@@ -1,5 +1,5 @@
 const data = window.KUDELKO_DATA;
-const waLink = 'https://wa.me/5491144463812?text=' + encodeURIComponent('Hola KUDELKO, quisiera solicitar una consulta para una necesidad industrial.');
+const waLink = 'https://wa.me/5491161396482?text=' + encodeURIComponent('Hola KUDELKO, quisiera solicitar una consulta para una necesidad industrial.');
 
 function buildMarkup() {
   const year = new Date().getFullYear();
@@ -253,7 +253,7 @@ function addStructuredData() {
     },
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+54 9 11 4446-3812',
+      telephone: '+54 9 11 6139-6482',
       contactType: 'sales',
       availableLanguage: ['Spanish']
     }

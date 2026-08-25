@@ -2,8 +2,8 @@ window.KUDELKO_DATA = {
   company: {
     name: 'KUDELKO Metalúrgica',
     slogan: 'Soluciones industriales de precisión',
-    phone: '+54 9 11 4446-3812',
-    phoneAlt: '+54 9 11 4446-3812',
+    phone: '+54 9 11 6139-6482',
+    phoneAlt: '+54 9 11 6139-6482',
     email: 'juankrzywak26@hotmail.com',
     address: 'San Lorenzo 4796, Munro, Buenos Aires',
     instagram: 'https://www.instagram.com/kudelkometal'
